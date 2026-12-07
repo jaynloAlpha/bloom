@@ -1,0 +1,99 @@
+{
+  "width": 640,
+  "height": 1280,
+  "quality": 78,
+  "chromaSubsampling": "4:2:0",
+  "paintings": [
+    {
+      "boss": "masked-capybara",
+      "theme": "橘泉游园",
+      "file": "art/stage/scene-capybara-v26.jpg",
+      "bytes": 145109
+    },
+    {
+      "boss": "giraffe",
+      "theme": "云端杂技场",
+      "file": "art/worlds/scene-giraffe-v26.jpg",
+      "bytes": 112929
+    },
+    {
+      "boss": "swimming-bear",
+      "theme": "月下潜游湖",
+      "file": "art/worlds/scene-bear-v26.jpg",
+      "bytes": 109848
+    },
+    {
+      "boss": "bat",
+      "theme": "倒悬钟楼",
+      "file": "art/worlds/scene-bat-v26.jpg",
+      "bytes": 121638
+    },
+    {
+      "boss": "carousel",
+      "theme": "旋梦木马场",
+      "file": "art/worlds/scene-carousel-v26.jpg",
+      "bytes": 134523
+    },
+    {
+      "boss": "barista",
+      "theme": "冷脸手冲街",
+      "file": "art/worlds/scene-barista-v26.jpg",
+      "bytes": 141225
+    },
+    {
+      "boss": "loofah-granny",
+      "theme": "砂锅老厨房",
+      "file": "art/worlds/scene-loofah-v26.jpg",
+      "bytes": 130692
+    },
+    {
+      "boss": "trick-board",
+      "theme": "赖皮棋局",
+      "file": "art/worlds/scene-board-v26.jpg",
+      "bytes": 124863
+    },
+    {
+      "boss": "elegant-penguin",
+      "theme": "冰面舞厅",
+      "file": "art/worlds/scene-penguin-v26.jpg",
+      "bytes": 133795
+    },
+    {
+      "boss": "roaring-sword",
+      "theme": "失控直播间",
+      "file": "art/worlds/scene-sword-v26.jpg",
+      "bytes": 121835
+    },
+    {
+      "boss": "zipper-bun",
+      "theme": "拉链蒸笼厂",
+      "file": "art/worlds/scene-bun-v26.jpg",
+      "bytes": 132125
+    },
+    {
+      "boss": "vintage-car",
+      "theme": "老车最后一圈",
+      "file": "art/worlds/scene-car-v26.jpg",
+      "bytes": 102447
+    },
+    {
+      "boss": "city-bus",
+      "theme": "翻牌观光城",
+      "file": "art/worlds/scene-bus-v26.jpg",
+      "bytes": 144980
+    },
+    {
+      "boss": "affirmation-sheep",
+      "theme": "便签云牧场",
+      "file": "art/worlds/scene-sheep-v26.jpg",
+      "bytes": 121703
+    },
+    {
+      "boss": "emperor-seal",
+      "theme": "玉玺催款殿",
+      "file": "art/worlds/scene-seal-v26.jpg",
+      "bytes": 154345
+    }
+  ],
+  "totalBytes": 1932057
+}

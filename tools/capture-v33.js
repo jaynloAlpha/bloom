@@ -1,0 +1,27 @@
+const fs=require('node:fs'),path=require('node:path'),kinds=require('../src/config/card-presentations'),seals=require('../src/config/formation-seals');
+module.exports=async function(call,root){
+ const ev=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value;},files=[];
+ async function draw(name,code=''){await ev(`(()=>{const{game:g,renderer:r}=__app;g.suspended=true;${code}r.draw(g,0);return true;})()`);const file='vfx/previews/v33-'+name+'.png',data=await ev("__app.renderer.canvas.toDataURL('image/png').split(',')[1]");fs.writeFileSync(path.join(root,file),Buffer.from(data,'base64'));files.push(file);}
+ const event=async(type,p)=>{await ev('__app.game.suspended=false');await call('Input.dispatchMouseEvent',{type,...p,button:'left',buttons:type==='mouseReleased'?0:1,clickCount:1});};
+ const point=async(x,y)=>ev(`({x:__app.renderer.offsetX+${x}*__app.renderer.scale,y:__app.renderer.offsetY+${y}*__app.renderer.scale})`);
+ async function click(action){const p=await ev(`(()=>{const r=__app.renderer,a=r.actions.find(a=>a.action===${JSON.stringify(action)});if(!a)throw Error('No action '+${JSON.stringify(action)});return{x:r.offsetX+(a.x+a.w/2)*r.scale,y:r.offsetY+(a.y+a.h/2)*r.scale};})()`);await event('mousePressed',p);await event('mouseReleased',p);}
+ await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false});
+ await ev(`(async()=>{const{game:g,renderer:r}=__app;g.suspended=true;r.art.release=function(){};await r.art.loadAll();const original=r.draw;r.draw=function(g,dt){return dt>0?undefined:original.call(this,g,dt);};g.update=function(){};r.resize({width:390,height:844,top:54,bottom:34,dpr:1});g.resize(r.height,r.pullGain);g.reset();g.mode='ready';g.profile.compliance={version:3,at:1};g.cardArtReady=true;g.homePanel=null;return true;})()`);
+ await draw('home');await click('home-training');await draw('training');await click('home-close');
+ for(const id of Object.keys(kinds)){
+  await draw('hand-'+id,`g.reset();g.world.clear();g.run.spawnIn=g.run.nextBossAt=1e9;g.cardArtReady=true;const card=g.giveCard('${id}');card.age=1;`);
+  const start=await ev(`(()=>{const r=__app.renderer,a=r.actions.find(a=>a.action.startsWith('active:'));if(!a)throw Error('No card');return{x:a.x+a.w/2,y:a.y+a.h/2};})()`),from=await point(start.x,start.y),to=await point(start.x,start.y-160);
+  const before=await ev('JSON.stringify([...__app.game.world.entities])');await event('mousePressed',from);await event('mouseMoved',to);await draw('preview-'+id);
+  if(await ev('JSON.stringify([...__app.game.world.entities])')!==before||await ev('__app.game.run.active.hand.length')!==1)throw Error('Preview mutated '+id);
+  await event('mouseMoved',from);await event('mouseReleased',from);if(await ev('__app.game.run.active.hand.length')!==1)throw Error('Return consumed '+id);await ev('__app.renderer.draw(__app.game,0)');
+  await event('mousePressed',from);await event('mouseMoved',to);await event('mouseReleased',to);if(await ev('__app.game.run.active.hand.length')!==0)throw Error('Release not consumed '+id);
+  if(seals[id])await draw('live-'+id,`for(const[,e]of g.world.query('activeEffect'))e.activeEffect.age=.7;`);
+ }
+ const devices=[];for(const [name,info]of [['small',{width:320,height:568,top:24,bottom:20,dpr:1}],['ipad',{width:1032,height:1376,top:56,bottom:20,dpr:1}],['ipad-landscape',{width:1180,height:820,top:48,bottom:20,dpr:1}]]){
+  await draw(name,`r.resize(${JSON.stringify(info)});g.resize(r.height,r.pullGain);g.reset();g.mode='ready';g.homePanel=null;`);await draw(name+'-training',`g.homePanel={kind:'training'};`);
+  devices.push(await ev(`(()=>{const r=__app.renderer;for(const a of r.actions)if(a.y<0||a.y+a.h>r.height+.1||a.x<0||a.x+a.w>390.1)throw Error('Clipped '+a.action);return{name:'${name}',height:r.height,stageWidth:r.scale*390};})()`));
+ }
+ await draw('perf',`r.resize({width:390,height:844,top:54,bottom:34,dpr:1});g.resize(r.height,r.pullGain);g.reset();g.world.clear();g.homePanel=null;g.suspended=false;for(const id of ${JSON.stringify(Object.keys(seals))}){g.run.active.castRest=0;const card=g.giveCard(id);if(!g.useCard(card.uid,195,350))throw Error('Stress cast '+id);}g.suspended=true;if(g.world.query('activeEffect').length!==8)throw Error('Missing stress effects');for(const[,e]of g.world.query('activeEffect'))e.activeEffect.age=.7;for(let i=0;i<30;i++){const x=45+i%6*60,y=155+Math.floor(i/6)*80;g.world.create({position:{x,y},collider:{radius:21},balloon:{type:'red',color:'#CB6750',hp:10,maxHp:10,phase:i,baseX:x}});}`);
+ const perf=await ev(`(()=>{const{game:g,renderer:r}=__app,t=[];for(let i=0;i<40;i++){r.time=i/60;const start=performance.now();r.draw(g,0);if(i>=10)t.push(performance.now()-start);}t.sort((a,b)=>a-b);return{environment:'Windows headless Chromium software rendering, DPR1; not mobile FPS',samples:t.length,meanDrawMs:t.reduce((a,b)=>a+b,0)/t.length,p95DrawMs:t[Math.floor(t.length*.95)],effects:g.world.query('activeEffect').length};})()`);
+ const report={passed:true,generatedTrainingIcon:true,formations:8,nativeCardMorphs:Object.keys(kinds).length,readOnlyPreview:true,reverseDrag:true,release:true,devices,perf,files};fs.writeFileSync(path.join(root,'docs/v33-visual-qa.json'),JSON.stringify(report,null,2)+'\n');return report;
+};

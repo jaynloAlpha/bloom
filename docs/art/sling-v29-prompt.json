@@ -1,0 +1,6 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "art/actors/sling-v12.png",
+  "source": "vfx/sources/sling-v29/glove.png",
+  "prompt": "Precise asset extraction/edit. Input image is a reference of a painted 1930s Cuphead-style wooden slingshot held in a white four-finger cartoon glove. Extract ONLY the WHITE GLOVE, preserving the original glove's exact silhouette, four finger/thumb arrangement, ink outlines, warm cream shading and pose. Remove EVERY trace of the wooden slingshot, leather wrapping, shaft, fork, brown grip and all background. The thumb and three curled fingers remain in their exact relative positions as one grip pose; the areas BETWEEN the thumb/fingers occupied by the old wooden handle must become TRANSPARENT, so an independently rendered different handle will show behind and between the glove fingers. No replacement handle, no new weapon, no props, no extra fingers, no text, no drop shadow. Include the short glove cuff on lower left, fully framed with 8% clear padding on an actual alpha transparent background. Return a single high quality sprite."
+}

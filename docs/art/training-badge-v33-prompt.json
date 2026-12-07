@@ -1,0 +1,7 @@
+{
+  "tool": "Built-in image_gen",
+  "reference": "art/lobbyicons/lobby-icons-v27.png",
+  "source": "vfx/sources/training-v33/training-badge-v33.png",
+  "runtime": "art/lobbyicons/training-badge-v33.png",
+  "prompt": "Use case: stylized-concept. Asset type: one transparent mobile game menu icon, centered circular badge. Reference image is the existing lobby icon sheet supplied: match its antique brass double round rim, deep teal enamel, ivory highlights, bold dark hand-drawn ink, simple warm flat colors and 1930s rubber-hose Cuphead-like cartoon charm. NEW SUBJECT: backstage training workshop. Inside the circular badge show an expressive squat brass dumbbell resting across a tiny crooked dark teal wooden workbench, a small wooden slingshot rising behind it, one brass adjustment gear at lower right. The dumbbell has narrowed determined pie-cut eyes, amusingly straining. Strong clear silhouette at 49px display, coherent uncluttered composition, subject fills the rim. No hands, no human figures, no letters, no words, no numbers, no watermark. Actual transparent background outside the circular badge, no square cream canvas. Keep badge front-facing and perfectly centered with 5% transparent margins."
+}

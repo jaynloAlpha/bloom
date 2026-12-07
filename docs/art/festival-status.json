@@ -1,0 +1,95 @@
+{
+  "tool": "built-in image_gen",
+  "promptFile": "docs/art/festival-generation-prompts.json",
+  "generated": [
+    {
+      "key": "festival_1",
+      "path": "art/festival1/festival-1-v19.png"
+    },
+    {
+      "key": "festival_2",
+      "path": "art/festival2/festival-2-v19.png"
+    },
+    {
+      "key": "festival_3",
+      "path": "art/festival3/festival-3-v19.png"
+    },
+    {
+      "key": "festival_4",
+      "path": "art/festival4/festival-4-v19.png"
+    },
+    {
+      "key": "festival_5",
+      "path": "art/festival5/festival-5-v19.png"
+    },
+    {
+      "key": "festival_6",
+      "path": "art/festival6/festival-6-v19.png"
+    },
+    {
+      "key": "festival_7",
+      "path": "art/festival7/festival-7-v19.png"
+    },
+    {
+      "key": "boss_barista",
+      "path": "art/boss6/barista-v19.png"
+    },
+    {
+      "key": "boss_loofah_granny",
+      "path": "art/boss7/loofah-granny-v19.png"
+    },
+    {
+      "key": "boss_trick_board",
+      "path": "art/boss8/trick-board-v19.png"
+    },
+    {
+      "key": "boss_elegant_penguin",
+      "path": "art/boss9/elegant-penguin-v19.png"
+    },
+    {
+      "key": "boss_roaring_sword",
+      "path": "art/boss10/roaring-sword-v19.png"
+    },
+    {
+      "key": "boss_zipper_bun",
+      "path": "art/boss11/zipper-bun-v19.png"
+    },
+    {
+      "key": "boss_vintage_car",
+      "path": "art/boss12/vintage-car-v19.png"
+    },
+    {
+      "key": "boss_city_bus",
+      "path": "art/boss13/city-bus-v19.png"
+    },
+    {
+      "key": "boss_affirmation_sheep",
+      "path": "art/boss14/affirmation-sheep-v19.png"
+    },
+    {
+      "key": "boss_emperor_seal",
+      "path": "art/boss15/emperor-seal-v19.png"
+    },
+    {
+      "key": "festival_props",
+      "path": "art/festivalprops/festival-props-v19.png"
+    },
+    {
+      "key": "fusion_fx",
+      "path": "art/fusionfx/fusion-fx-v20-clean.png"
+    },
+    {
+      "key": "fusion_legacy",
+      "path": "art/fusionlegacy/fusion-legacy-v20-clean.png"
+    },
+    {
+      "key": "lobby_icons",
+      "path": "art/lobbyicons/lobby-icons-v21.png"
+    },
+    {
+      "key": "lobby_mascot",
+      "path": "art/lobbymascot/lobby-mascot-v22.png"
+    }
+  ],
+  "pending": []
+}

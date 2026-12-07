@@ -1,0 +1,10 @@
+const fs=require('node:fs'),{Game}=require('../src/game/game'),P=require('../src/game/run-profile'),E=require('../src/game/economy'),cfg=require('../src/config/economy');
+function random(seed){return()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};}
+const g=new Game({rng:random(1),metaRng:random(825179)});g.mode='ready';
+const count=50000,prizes={coins:0,collection:0,retry:0,coupon:0,tiers:[0,0,0,0]},totals={coins:0};
+// Fresh ownership and pity for each trial measures the disclosed BASE table.
+for(let i=0;i<count;i++){g.profile=P.clean({tokens:2});const row=P.drawBatch(g,1).items[0];if(row.type==='coins'){prizes.coins++;totals.coins+=row.amount;}else if(['retry','coupon'].includes(row.type))prizes[row.type]++;else{prizes.collection++;prizes.tiers[row.tier]++;}P.claim(g);}
+const winningRuns={};for(const difficulty of Object.keys(cfg.difficultyRewards)){const runs=[];for(let seed=1;seed<=250;seed++){const sim=new Game({difficulty,rng:random(seed),metaRng:random(seed^0x51bc)});sim.reset();for(let i=0;i<944;i++)E.onPop(sim,{x:100,y:200});sim.finish('won');runs.push(sim.profile.coins);}const average=runs.reduce((a,b)=>a+b,0)/runs.length;winningRuns[difficulty]={pops:944,samples:runs.length,min:Math.min(...runs),max:Math.max(...runs),average,firstChestRuns:cfg.chestPrice/average};}
+const report={samples:count,baseProbabilities:Object.fromEntries(['coins','collection','retry','coupon'].map(k=>[k,prizes[k]/count])),tierProbabilities:prizes.tiers.map(n=>n/count),meanCoinPrize:totals.coins/prizes.coins,winningRuns,note:'Drop replays use a fixed observed pop count, not difficulty-specific completion rates. Base probabilities exclude the disclosed fifth-box pity; free boxes are granted, never automatically chained.'};
+for(const k of ['coins','collection','retry','coupon'])if(Math.abs(report.baseProbabilities[k]-cfg[k==='coins'?'coinChance':k+'Chance'])>.01)throw Error('Economy probability mismatch '+k);
+fs.writeFileSync('docs/economy-audit.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

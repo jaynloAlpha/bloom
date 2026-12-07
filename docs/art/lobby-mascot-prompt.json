@@ -1,0 +1,12 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "vfx/sources/lobby/lobby-poster-v21-unused.png",
+  "source": "vfx/sources/lobby/lobby-mascot-v22-source.png",
+  "key": "lobby_mascot",
+  "pack": "lobbymascot",
+  "dest": "art/lobbymascot/lobby-mascot-v22.png",
+  "cols": 1,
+  "rows": 1,
+  "equalCells": true,
+  "prompt": "Edit the supplied vintage orange carnival poster. Extract ONLY its central original mascot as a faithful transparent-background cutout: the cream oval balloon-headed smiling character with black pie-cut eyes, red cheeks, black rubber-hose limbs, gold four-finger gloves and big gold shoes, holding the wooden Y slingshot aloft in its left-image hand and the other hand on its hip. Preserve the exact face, proportions, pose, colors, ink outlines and aged watercolor/paper pigment texture from the original image, do not redesign. Remove the orange paper, decorative border, dark oval backdrop, floor oval, all text and all non-character objects. Keep the complete slingshot, strings, shoes, glove fingertips and balloon knot/string intact. No shadow outside the silhouette, no medallion or backdrop. Center the full character tightly in a nearly square canvas with only a small transparent margin. True transparent alpha, crisp production game UI illustration."
+}

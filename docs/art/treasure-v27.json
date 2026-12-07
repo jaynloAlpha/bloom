@@ -1,0 +1,32 @@
+[
+  {
+    "id": "skin_art",
+    "file": "art/treasure/skin-art-v27.png",
+    "bytes": 2109479
+  },
+  {
+    "id": "relic_art",
+    "file": "art/treasure/relic-art-v27.png",
+    "bytes": 439263
+  },
+  {
+    "id": "treasure_chest",
+    "file": "art/treasure/treasure-chest-v27.png",
+    "bytes": 702755
+  },
+  {
+    "id": "treasure_fx",
+    "file": "art/treasure/treasure-fx-v27.png",
+    "bytes": 776483
+  },
+  {
+    "id": "treasure_hands",
+    "file": "art/treasure/treasure-hands-v27.png",
+    "bytes": 1242406
+  },
+  {
+    "id": "lobby_icons",
+    "file": "art/lobbyicons/lobby-icons-v27.png",
+    "bytes": 420886
+  }
+]

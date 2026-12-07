@@ -1,0 +1,6 @@
+// Synchronize authoring metadata with the runtime configuration.
+const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..');
+function main(){const specs=require('../src/config/illustrations'),manifest=require('../assets/manifest.json');for(const[id,s]of Object.entries(specs))manifest.productionAtlases[id]=s;
+ for(const[id,frame]of[['golden-surprise',28],['relic-cashier',8]]){const item={id:'balloon.'+id,target:'../'+specs.relic_stage.image,status:'ready',atlas:'relic_stage',frame};const at=manifest.sprites.findIndex(s=>s.id===item.id);if(at<0)manifest.sprites.push(item);else manifest.sprites[at]=item;}
+ manifest.specialRelicsV42={prompts:'docs/art/special-relics-v42-prompts.json',handRepair:'docs/art/glove-v42-repair-prompts.json',runtime:specs.relic_stage.image,icons:specs.relic_art.image};fs.writeFileSync(path.join(root,'assets/manifest.json'),JSON.stringify(manifest,null,2)+'\n');fs.writeFileSync(path.join(root,'src/config/art-bytes.js'),'// Source resource weights for loading progress.\nmodule.exports='+JSON.stringify(Object.fromEntries(Object.entries(specs).map(([id,s])=>[id,fs.statSync(path.join(root,s.image)).size])),null,2)+';\n');}
+if(require.main===module)main();

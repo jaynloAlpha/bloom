@@ -1,0 +1,77 @@
+{
+  "tool": "built-in image_gen",
+  "jobs": [
+    [
+      "skins",
+      "Production game raster asset. Unmistakable Cuphead / 1930s Fleischer rubber-hose ink-and-paint style, original artwork. Bold variable dark ink contours, squashy grotesque shapes, flat cel colors with one simple shadow, restrained gouache and very subtle film grain. NOT realistic watercolor, 3D, ornate photoreal metal, pixel art, or generic UI vector. Match reference cartoon linework. Real transparent background, no opaque background, labels, letters or captions. Exactly the requested regular grid, all cels fully contained with clear transparent gutters. ATLAS exactly 4 columns x 3 rows, tall portrait cells, equal cells. TEN distinct full Y shaped slingshots and a white FOUR-FINGER cartoon glove gripping handle, all FRONT view, same silhouette geometry and same scale/anchor as reference slingshot, fork caps near 10% cell height, hand and handle end at 90%. No rubber bands, no loaded balls, no additional arms. Keep all ten weapons' two fork caps at IDENTICAL positions, same wide Y and handle length. Row-major cells: 1 plain oak brown leather grip; 2 plain reddish cedar red cloth grip; 3 plain pale icy-blue painted wood navy grip; 4 plain jade-green branch with tan grip (these first four modest and unadorned); 5 purple star-inlaid wood with little silver rivets; 6 old-gold engraved wood with crimson binding; 7 storm-blue bone-shaped wood with tiny copper lightning inlays (these three a little more elaborate); 8 legendary crimson sun/phoenix fork with flame-shaped carved golden tips and dark red grip; 9 legendary moonlit silver-blue fork with crescent carvings and blue pearly ornaments; 10 supreme ivory-and-gold angelic fork with tiny carved feather motifs and small halo on crown, spectacular but original Y silhouette maintained; 11 isolated pale gold star sparkle cluster; 12 isolated pair ivory angel feathers. No large wings on weapon itself. Glove is white and exactly 4 fingers for every weapon. Assets for actual in-game weapon, not card pictures.",
+      [
+        "C:/common/kids-games/minigame/art/actors/sling-v12.png",
+        "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-2bb2b149-8a74-4120-b51d-447012e48c26.png"
+      ]
+    ],
+    [
+      "relics",
+      "Production game raster asset. Unmistakable Cuphead / 1930s Fleischer rubber-hose ink-and-paint style, original artwork. Bold variable dark ink contours, squashy grotesque shapes, flat cel colors with one simple shadow, restrained gouache and very subtle film grain. NOT realistic watercolor, 3D, ornate photoreal metal, pixel art, or generic UI vector. Match reference cartoon linework. Real transparent background, no opaque background, labels, letters or captions. Exactly the requested regular grid, all cels fully contained with clear transparent gutters. ATLAS exactly 4 columns x 2 rows, eight equally sized isolated relic objects. No borders or badges. Row major: 1 worn cream theater ticket with large red lucky star and ragged corner; 2 rolled old ivory bandage with tiny red heart stitched into it; 3 little red/cream/turquoise paper windmill on wooden stick; 4 crooked old ochre candlestick with a lively small flame; 5 lucky brass pocket watch with two tiny star dice attached; 6 silver-blue sealed frost letter inside a small open icy reliquary; 7 squat dark jade stone seal/charm with a little cracked mountain emblem and gold chain; 8 supreme small ivory feather crown with gold halo and luminous blue central gem. Three first modest, next two enriched, next two strong enchanted relics, last visually magnificent. Strong readable silhouette even at 40px.",
+      [
+        "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-2bb2b149-8a74-4120-b51d-447012e48c26.png",
+        "C:/common/kids-games/minigame/art/lobbymascot/lobby-mascot-v22.png"
+      ]
+    ],
+    [
+      "chest",
+      "Production game raster asset. Unmistakable Cuphead / 1930s Fleischer rubber-hose ink-and-paint style, original artwork. Bold variable dark ink contours, squashy grotesque shapes, flat cel colors with one simple shadow, restrained gouache and very subtle film grain. NOT realistic watercolor, 3D, ornate photoreal metal, pixel art, or generic UI vector. Match reference cartoon linework. Real transparent background, no opaque background, labels, letters or captions. Exactly the requested regular grid, all cels fully contained with clear transparent gutters. ANIMATION SPRITE SHEET exactly 4 columns x 2 rows of the SAME treasure chest, consistent size, camera, lighting and silhouette. Cute menacing vermilion wooden treasure chest with chunky ochre brass bands, star keyhole lock and a mischievous eyebrow on lid; three-quarter frontal view. Row major eight complete cels: 1 closed resting; 2 anticipation leaning left squash; 3 anticipation leaning right stretch; 4 struck on central lock with small white jagged impact star, lid cracking; 5 lid half open with narrow cream-gold light slit; 6 lid dramatically thrown fully open, small rim glow (no tall beams); 7 open chest relaxed with lid back and dark interior; 8 open chest with few golden sparkles falling at edges. Do not put prize items inside the chest. Every chest's floor baseline and body center identical, all eight cels fully contained.",
+      [
+        "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-2bb2b149-8a74-4120-b51d-447012e48c26.png"
+      ]
+    ],
+    [
+      "fx",
+      "Production game raster asset. Unmistakable Cuphead / 1930s Fleischer rubber-hose ink-and-paint style, original artwork. Bold variable dark ink contours, squashy grotesque shapes, flat cel colors with one simple shadow, restrained gouache and very subtle film grain. NOT realistic watercolor, 3D, ornate photoreal metal, pixel art, or generic UI vector. Match reference cartoon linework. Real transparent background, no opaque background, labels, letters or captions. Exactly the requested regular grid, all cels fully contained with clear transparent gutters. VFX and frame ATLAS exactly 4 columns x 4 rows, sixteen equal square cels. Row-major: 1 simple worn bronze square prize icon frame EMPTY transparent center, restrained rivets; 2 silver/teal scalloped prize icon frame EMPTY center and small corner glints; 3 elaborate gold star-crowned square prize frame EMPTY center; 4 majestic ivory/gold feather-wing square prize frame EMPTY center with tiny halo; 5 one tall narrow golden/cream corkscrew light ribbon winding upward, energy not a physical ribbon; 6 two wider interwoven white-gold helix light trails; 7 golden fan of upward radiant light wedges, translucent edges; 8 round cream-gold sunburst with clear rays and empty center; 9 gold star firework burst with tiny trailing star dots; 10 vermilion/turquoise celebratory firework burst; 11 a scattering of simple gold coin silhouettes; 12 black/cream jagged cartoon impact burst with wisps; 13 PAIR of semi-transparent ivory angel wings folded; 14 PAIR of semi-transparent ivory angel wings half spread; 15 PAIR semi-transparent ivory angel wings fully unfurled majestic; 16 one LARGE beautiful cream leather/painted sphere projectile with dark engraved curling filigree and embossed tiny stars, seam and small ochre highlight, crisp enough for macro camera view. No writing or stats. Energy shapes distinct bold focal center, subtle transparent edges, not heavy solid discs.",
+      [
+        "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-2bb2b149-8a74-4120-b51d-447012e48c26.png"
+      ]
+    ],
+    [
+      "hands",
+      "Production game raster asset. Unmistakable Cuphead / 1930s Fleischer rubber-hose ink-and-paint style, original artwork. Bold variable dark ink contours, squashy grotesque shapes, flat cel colors with one simple shadow, restrained gouache and very subtle film grain. NOT realistic watercolor, 3D, ornate photoreal metal, pixel art, or generic UI vector. Match reference cartoon linework. Real transparent background, no opaque background, labels, letters or captions. Exactly the requested regular grid, all cels fully contained with clear transparent gutters. ANIMATION SHEET exactly 4 columns x 2 rows, eight equal tall portrait cels, fixed frontal first-person camera, consistent original wooden Y slingshot and TWO white FOUR-FINGER rubber-hose cartoon gloved hands, holding hand rises from bottom-left and pulling hand enters lower right. Match reference slingshot shape. This is a cohesive powerful draw and shoot action, not character portraits. ALL cells complete prop and hands with transparent background; no floor. Row-major: 1 bow rising from bottom, right hand approaching empty pouch; 2 bow held upright aiming ahead, right hand pinching empty leather pouch near center; 3 right glove pulls pouch down and closer toward camera, elastic bands taut; 4 maximum pull, right glove and empty pouch large in foreground near lower-right, bow farther away toward upper-left, strong perspective and tension; 5 release, right fingers snap open, empty pouch shoots forward, bow flexed; 6 elastic recoil, bow tips spring back, right glove trails toward lower right; 7 settling recoil, bow upright and right hand lowering; 8 bow lowers out of frame with hands. No ball or projectile in ANY cel, empty pouch throughout (we render a separate engraved ball). Exactly FOUR fingers total per hand, no extra digits. No speed lines outside silhouettes. Dramatic high-quality cartoon acting.",
+      [
+        "C:/common/kids-games/minigame/art/actors/sling-v12.png",
+        "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-2bb2b149-8a74-4120-b51d-447012e48c26.png"
+      ]
+    ],
+    [
+      "icons",
+      "Production game raster asset. Unmistakable Cuphead / 1930s Fleischer rubber-hose ink-and-paint style, original artwork. Bold variable dark ink contours, squashy grotesque shapes, flat cel colors with one simple shadow, restrained gouache and very subtle film grain. NOT realistic watercolor, 3D, ornate photoreal metal, pixel art, or generic UI vector. Match reference cartoon linework. Real transparent background, no opaque background, labels, letters or captions. Exactly the requested regular grid, all cels fully contained with clear transparent gutters. ATLAS exactly 2 columns x 3 rows, six regular square cels. Each cell a custom chunky round teal/cream/ochre enamel cartoon button badge, full badge contained. Flat punchy cel color and confident ink, minimal fine texture, all readable at 50px, no writing. In reading order: 1 mischievous vermilion treasure chest with star lock and two tickets popping behind, for lottery; 2 open crooked teal wardrobe containing a wooden Y slingshot, for skin collection; 3 glass display bell protecting an ivory feather and little gold star, for RELIC collection, NO root or plant; 4 thick open illustrated ability book with flame/snowflake/wind emblems; 5 red lucky star ticket pierced by a gold arrow, for start game; 6 white FOUR-FINGER gloved hand doing a curled return gesture on teal disc. Simple graphic bold shapes, DO NOT imitate old detailed engraved realistic medallions.",
+      [
+        "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-2bb2b149-8a74-4120-b51d-447012e48c26.png",
+        "C:/common/kids-games/minigame/art/lobbymascot/lobby-mascot-v22.png"
+      ]
+    ]
+  ],
+  "paths": [
+    {
+      "id": "skins",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-071483d2-f8ec-4ebe-902a-857f8d2690a8.png"
+    },
+    {
+      "id": "relics",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-23af4a23-c50d-4bff-9025-262294f0291a.png"
+    },
+    {
+      "id": "chest",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-f758a4c5-65cc-49d0-8122-b48eab8be49d.png"
+    },
+    {
+      "id": "fx",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-c5f29860-cffc-451e-a4df-b2bca3ad2cb0.png"
+    },
+    {
+      "id": "hands",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-bdf2fb2f-2cd5-40bc-9a74-8ddc529c5b85.png"
+    },
+    {
+      "id": "icons",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-eb751695-a6d6-4185-8ee3-670331839734.png"
+    }
+  ]
+}

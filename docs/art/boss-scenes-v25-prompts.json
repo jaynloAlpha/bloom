@@ -1,0 +1,157 @@
+{
+  "style": "Use case: stylized-concept. Production portrait background painting for an original 1930s rubber-hose cartoon balloon slingshot game. Match attached reference's hand-inked slightly sinister vintage watercolor gouache, warm paper tooth, restrained faded pigments, dark brown linework, elegant depth and excellent polish. One portrait 1:2-ish full bleed environment, NO UI, no writing, no characters, no foreground balloons, no slingshot, no curtain or picture frame. Keep central x=20%-80%, y=15%-80% quiet, pale, low contrast and mostly clear for fast action; elaborate recognizable scenery on outer sides and distant top. Bottom 16% has foreground floor or dock, sky continues to very top. Avoid busy center, photoreal, 3D, pixel art, logos. ",
+  "jobs": [
+    [
+      "capybara",
+      "Masked capybara carnival: a faded vermilion festival street, hot-spring tubs and orange trees near the edges, a distant striped roller coaster. Honey parchment sky, muted sage, terracotta.",
+      "steam"
+    ],
+    [
+      "giraffe",
+      "Upside-down giraffe aerial circus: impossibly tall striped circus poles, little propeller weather vanes and suspended observation rings high at the sides, distant rolling hills, butter yellow and powder teal.",
+      "wind"
+    ],
+    [
+      "bear",
+      "Swimming grizzly moonlit lake: deep pine silhouettes at the side banks, a small diving platform and wooden dock along the bottom, silver water with wide calm reflections. Smoky blue, sage, pale cream center.",
+      "water"
+    ],
+    [
+      "bat",
+      "Inverted bat haunted bell tower: crooked gothic rooftops on the sides, huge distant moon, bat-shaped weather vane, dusty violet twilight, quiet cream-blue mist across the playfield.",
+      "stars"
+    ],
+    [
+      "carousel",
+      "Sinister carousel fairground: ornate old carousel horses on distant circular platforms at side edges, scalloped canopy, brass poles and jewel bulbs; warm pink, muted brass and pale cream.",
+      "wheel"
+    ],
+    [
+      "barista",
+      "Aloof pour-over coffee shop: terracotta coffee roaster and enormous copper gooseneck kettles on side counters, stacked porcelain cups, hanging vinyl records; pale warm coffee mist center, dark teal and burnt sienna.",
+      "steam"
+    ],
+    [
+      "loofah",
+      "Grandmother loofah soup kitchen: giant cracked clay casseroles on side stoves, hanging green loofahs, shelves of bowls, checker kitchen tiles at bottom, buttery steam haze center.",
+      "steam"
+    ],
+    [
+      "board",
+      "Cheating five-in-a-row dream pavilion: warped wooden chessboard garden at bottom, black and white stone lanterns at sides, floating geometric board terraces distant, ink black, tea brown, celadon fog.",
+      "stones"
+    ],
+    [
+      "penguin",
+      "Elegant penguin ice ballroom: art deco black-white dancefloor at bottom, silver spotlight towers along side edges, pink velvet scallops only distant, ice sculptures and giant sunglasses-shaped arch in the distance; pearl sky-blue and blush.",
+      "spotlight"
+    ],
+    [
+      "sword",
+      "Roaring sword broken broadcast studio: crimson microphone towers and coils of cable framing side edges, off-air vintage studio cameras, cracked soundproof walls, small red recording lamps; dusty red, charcoal, pale peach center.",
+      "signal"
+    ],
+    [
+      "bun",
+      "Deceptive steamed bun factory: stacked giant bamboo steamers at side edges, brass conveyor rollers at bottom, billowing pale steam, tidy geometric zipper-shaped factory pipes, ivory, bamboo gold, muted brick red.",
+      "steam"
+    ],
+    [
+      "car",
+      "Old red car midnight drift circuit: curved checkered raceway along bottom, distant art deco pit garage and golden road signs at edges, tire stacks, glowing amber headlights; petrol blue, faded red, cream haze.",
+      "headlights"
+    ],
+    [
+      "bus",
+      "Absurd city sightseeing postcard: whimsical layered skyline and bridge at side edges, sunny yellow tram stop, tiny old tourist camera silhouettes, pale aqua sky and open center, amber street at bottom.",
+      "city"
+    ],
+    [
+      "sheep",
+      "Affirmation sheep paper dream meadow: soft rolling paper hills, trophy-shaped trees and sticky-note leaves with tiny sun/star doodles at sides, a little tilted mirror in distance, warm ivory, blush, pastel mint.",
+      "notes"
+    ],
+    [
+      "seal",
+      "Fraudulent emperor jade palace: gold dragon-shaped roof silhouettes at sides, floating bamboo-scroll clouds, jade stone terrace at bottom, vermilion lanterns, tiny distant imperial gate; muted gold, jade green, pale parchment center.",
+      "embers"
+    ]
+  ],
+  "paths": [
+    {
+      "i": 0,
+      "id": "capybara",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-f21c4425-4ef1-404d-b9d4-918729996e42.png"
+    },
+    {
+      "i": 1,
+      "id": "giraffe",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-8846e7da-0431-4feb-b408-0dc95e8e4b33.png"
+    },
+    {
+      "i": 2,
+      "id": "bear",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-af5b3ad1-630b-48bc-af72-3984ba3921fe.png"
+    },
+    {
+      "i": 3,
+      "id": "bat",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-c845df54-4c88-4bce-9bdc-875793d04983.png"
+    },
+    {
+      "i": 4,
+      "id": "carousel",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-9fd091ce-e52b-4038-8846-426a0bd35e6a.png"
+    },
+    {
+      "i": 5,
+      "id": "barista",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-ac0f9659-bc04-4ff7-a500-1319ba9a8975.png"
+    },
+    {
+      "i": 6,
+      "id": "loofah",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-01e03d65-776f-404b-b908-fc97f143a878.png"
+    },
+    {
+      "i": 7,
+      "id": "board",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-16b38b05-d0af-4dd5-a93c-a45b7cce89a8.png"
+    },
+    {
+      "i": 8,
+      "id": "penguin",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-8f5c80bf-fe59-4275-8a9e-3fc286bfcad7.png"
+    },
+    {
+      "i": 9,
+      "id": "sword",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-345269bd-7a32-4904-a75d-d1f93a1604db.png"
+    },
+    {
+      "i": 10,
+      "id": "bun",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-d4fda870-4653-4d5a-92fd-892a9ed36899.png"
+    },
+    {
+      "i": 11,
+      "id": "car",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-41e1f575-0572-4de8-a253-99486b29811f.png"
+    },
+    {
+      "i": 12,
+      "id": "bus",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-d2bec4b8-c1dc-4a69-b51e-9c0d1789085c.png"
+    },
+    {
+      "i": 13,
+      "id": "sheep",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-c45a39cf-1775-472e-b944-3bc4bd9ae1ab.png"
+    },
+    {
+      "i": 14,
+      "id": "seal",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-d5f16d86-1c2f-49ab-9490-ac7ffeb1abe8.png"
+    }
+  ]
+}

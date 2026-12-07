@@ -1,0 +1,60 @@
+// Fifty authored silhouettes, with one visible shell action per form. Strings
+// are art briefs, not UI instructions; no event depends on meme recognition.
+const rows=[
+ ['opossum','背手负鼠','hang','Grey white upright opossum, both paws behind back, sloping shoulders, resigned stare, long dangling balloon string.'],
+ ['blade-dog','刀盾狗','shield','Shiba dog head on plump frog body, four-finger paws grip tiny blade-shaped balloon and round balloon shield, bewildered defiance.'],
+ ['gentle-penguin','高雅人士企鹅','sway','Fat penguin in black sunglasses, balloon tuxedo around belly, leans proudly backwards.'],
+ ['orange-capybara','顶橘水豚','cap','Squircle capybara, short thick legs, upward nostrils, empty stare, orange spherical balloon balanced on head.'],
+ ['ai-human','AI眼里的人类','burden','Exhausted messy-haired office human, coffee cup in four-finger hand, hunched under huge grey paper-mountain balloons.'],
+ ['scarf-comedian','小沈阳彩色头巾','handoff','Rubberhose comedian in vivid blue long balloon headscarf, off-center knot, offers matching scarf with four-finger hand.'],
+ ['gold-python','黄金蟒蛇西装','armor','Gold yellow snakeskin-pattern balloon gentleman, reflective embossed scales, broad tailored shoulders, thin serpentine companion balloon.'],
+ ['missing-strokes','常州笔画保卫战','fragment','Chinese calligraphic stroke-shaped long balloons forming a broken character-like open silhouette, missing central stroke, little deflated skins. No legible text.'],
+ ['pig-bundle','浪浪山小猪妖','burden','Chubby dusty-pink little pig goblin in rough cloth, burden sack larger than body, pulled back by sack, short trailing foot string.'],
+ ['cyber-cat-wand','电子逗猫棒','lure','Slender balloon cat wand with grip grooves, erratically moving bright cyan orb on flexible tip, soft transparent glow.'],
+ ['bitten-football','苏超笔画被吃','fragment','White football balloon with black inflated calligraphy strokes missing bites, melting stroke edges, loose stroke scraps nearby.'],
+ ['study-lightstick','学科应援棒','chorus','Transparent concert lightstick balloon, vivid fluorescent orb, tiny math and science symbol balloon attachments around grip, no text.'],
+ ['village-coffee','村咖气球杯','steam','Rustic ceramic and bamboo-woven coffee cup foil balloon, fluffy steam balloon curls, tiny mud drop at base.'],
+ ['cyber-ledger','赛博对账','balance','Two transparent round bubbles joined by cable balloon at fixed distance, one holds crumpled paper, other holds coins.'],
+ ['alive-face','活人感','feint','Round latex balloon with handpainted asymmetric face, unequal eyes, uneven blush, one corner of mouth smiles and other twitches.'],
+ ['composed-tumble','从容到翻滚','tumble','Composed round balloon linked by twisted tube to tangled long balloon tail, dignified front and chaotic trailing balloon chain.'],
+ ['robot-cover','具身智能替班','shell','Transparent seated human balloon silhouette, miniature busy bent-over robot balloon inside the limp outer body.'],
+ ['prepacked','预制XX','parcel','Clear orb holding tiny burger, drink and dessert balloons, each wrapped in shiny transparent film, cheerful pristine packaging.'],
+ ['badge-ring','谷子挂环','orbit','Ring densely hung with small glossy pinbadge-shaped balloons, iridescent gold foil gleams, funny tiny faces on medallions.'],
+ ['last-percent','韧性余额1%','last','Large round balloon full and glossy above, translucent segmented battery bars below, only bottom bar has weak warm glow. No numerals.'],
+ ['digital-nomad','数字游民','roam','Human balloon with half-open laptop torso, crossed legs like beach chair, small sun above and wavy wifi balloon tail.'],
+ ['sorry-water','王楚然·对不起比水快','echo','Comic side-stepping performer balloon, blue droplet already ahead of mouth, very thin white speed streaks and delayed splash behind.'],
+ ['iron-shorts','杨迪铁裤衩','armor','Grimacing rubberhose comedian wearing heavy grey metallic balloon shorts, splayed legs, one four-finger hand holds lower back.'],
+ ['taoist-comedian','杨迪李莫愁','sweep','Smiling comic performer in Taoist hair bun and long robe, tries solemn expression but smirks, long horsetail-whisk balloon.'],
+ ['scarf-pair','头巾二连','pair','Two rubberhose people side by side in vivid matching scarves, second neon greener and tugs first scarf, resigned comic expressions, four fingers.'],
+ ['cry-face','放声大哭脸','tear','Huge yellow round face balloon, enormously open mouth, two thick waterfall tear balloons dangling to lower edge.'],
+ ['penguin-dance','企鹅群舞','chorus','Three small fat penguins in black sunglasses and tuxedos, matching side-lean dance pose, clear group silhouette.'],
+ ['study-chorus','学科战歌束','chorus','Bouquet of four transparent long lightstick balloons topped with vivid different colored orbs, linked by thin strings, small science emblems.'],
+ ['friendship-football','友谊第十四','chair','Football balloon reclining on tiny chair, blank rectangular foil sign beside it, deliberately relaxed lean.'],
+ ['pig-coffee','小猪妖村咖','parcel','Dusty pink pig goblin sitting on rim of rustic coffee-cup balloon, huge sack hanging beside handle, steam above and mud dot below.'],
+ ['laugh-dragon','大笑奶龙','laugh','Yellow small-headed large-bodied comic dragon balloon, huge strained toothy grin, slightly sinister rubberhose smile, no gore.'],
+ ['wobble-blade-dog','摇晃刀盾狗','shield','Dizzy Shiba head frog-body balloon spinning with tiny blade and round shield, wide confused eyes, equipment wobbling, four-finger paws.'],
+ ['heartburn-cook','烧心老板','ember','Aproned frowning cook balloon, four-finger hands hold huge cracked stomach-shaped balloon with dark red ember core.'],
+ ['gomoku-pose','飞沙走石棋脸','chess','Startled rubberhose balloon with square open mouth, eyes wide, exaggerated stiff dramatic pose, several floating black white stone balloons.'],
+ ['runaway-tumble','连滚带爬','tumble','Upright round balloon attempting composure, long tangled strip-balloon body spirals and flails behind, elongated rolling silhouette.'],
+ ['hissing-cat','妙脆角小猫','feint','Round orange cat balloon with sharp triangular snack-shaped ears, skew omega mouth, flat airplane ears, bristling tiny fur, defiant eyes.'],
+ ['loofah-soup','为你好丝瓜汤','steam','Transparent soup-bowl bubble with green long loofah balloons inside, expressionless elderly face balloon floating above like a lid.'],
+ ['shrug','如何呢又能怎','hang','Human balloon shrugging shoulders to ears, four-finger palms open, crooked head, flat brows and perfectly level deadpan mouth.'],
+ ['stable-core','内核稳定','repel','Perfect matte round balloon with stern quiet face, faint transparent repulsion halo, little water beads and salt-like balloons bouncing away.'],
+ ['paid-spirit','带薪精神离职','spirit','Seated office human balloon with four-finger hands typing, head transparent and empty, ghost head lags above the falling body.'],
+ ['vision-pancake','愿景大饼','burden','Huge golden halo pancake balloon with cloud motifs, four-finger hand gently squashes tiny office worker balloon underneath, absurd pomp.'],
+ ['social-pink','大型社死','fragment','Bright pink embarrassed human balloon, four-finger hands over face with gaps, standing on cracked platform-shaped balloon with little star fragments.'],
+ ['melon-badger','瓜田里的猹','roam','Chubby badger on giant cracked watermelon balloon, head buried in red pulp, raised rump and tail, little legs scrabble in air.'],
+ ['polite-refusal','婉拒了哈','parry','Smiling human balloon in white four-finger glove, palm extended in stop gesture, tiny request orb bounces off the glove along a curved path.'],
+ ['speechless','一整个大无语','hang','Oversized upper-half face balloon, two parallel horizontal eye slits and a shallow downward mouth, enormous silent resigned expression.'],
+ ['answer-roar','回答我咆哮脸','roar','Angry comic human face balloon, huge black open mouth, round furious eyes, four-finger hand points forward, a few tiny droplet balloons.'],
+ ['qin-coin','信我是秦始皇','coin','Chibi first emperor balloon in black robe and tangled bead crown, four-finger hand offers one tiny copper coin, pompous comic face.'],
+ ['old-director','老登电影','armor','Grumpy elderly film director balloon with cap and white beard, folded four-finger hands, upturned chin, blank cracked clapboard.'],
+ ['sniffle-face','没出息哽咽','tear','Crumpled sobbing face balloon, huge blue tears pooled in eyes, trembling wavy mouth and wrinkled chin, detached tear droplets.'],
+ ['confused-dog','我的刀盾迷惑狗','feint','Confused dog balloon tilts head, uneven ears and unequal round eyes, tiny blade balloon and shield balloon hover separately beside it.']
+];
+const pending=require('./festival-art-state').pending;
+const result=rows.map(([id,name,behavior,brief],i)=>({id,name,behavior,brief,rank:16+i,festival:true,sheet:'festival_'+(1+Math.floor(i/8)),row:i%8,color:['#A3A49B','#B9905B','#7F8D94','#CAA264','#9F8D9B'][i%5],weight:.58,unlockTime:600+i*18,minBosses:5+Math.floor(i/5),speed:behavior==='hang'?.56:behavior==='tumble'?.7:.72,downRank:i<4?15:16+i-4,...(i%10===8?{splitRank:Math.min(9,7+Math.floor(i/20)),splitCount:2}:{}),rx:['pair','balance','chorus','parcel'].includes(behavior)?1.3:1,ry:['burden','tumble','lure'].includes(behavior)?1.3:1}));
+for(const b of result)b.artPending=pending.includes(b.sheet);
+const available=rank=>{let b=result.find(b=>b.rank===rank);while(b?.artPending){rank=b.downRank;b=result.find(b=>b.rank===rank);}return rank;};
+for(const b of result){b.downRank=available(b.downRank);if(b.splitRank)b.splitRank=available(b.splitRank);}
+module.exports=result;

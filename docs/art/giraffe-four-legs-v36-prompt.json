@@ -1,0 +1,36 @@
+{
+  "tool": "built-in image_gen",
+  "source": "vfx/sources/boss-acting-v36/giraffe-four-legs-v36-final.png",
+  "runtime": "art/giraffe/giraffe-acting-v36.png",
+  "prompt": "Edit target is image 1, an existing 4-column by 5-row transparent giraffe animation atlas. Image 2 is an annotated detail showing the EXACT unwanted FIFTH leg with an arrow. Repair that anatomical error throughout ALL TWENTY cels. KEEP exactly FOUR splayed legs per giraffe: the two legs pointing to the upper-left/upper-right and the two legs extending sideways left/right from the round torso. REMOVE the EXTRA short downward-left dangling leg/hoof that hangs below the belly beside the start of the neck, precisely the one indicated in image 2. Do NOT remove the horizontally left-pointing leg. In row TWO also remove the extra hoof-like hands gripping the lower neck, leaving only the same four torso-attached splayed legs. Close the belly contour naturally where the extra leg was removed, continuing the existing ink outline, golden belly fill and spotted neck; do not leave stumps, grey patches or blur. Preserve all original facial expressions, coiled-neck wind-up in row TWO, fleshy accordion-compressed neck at row THREE column ONE, all head-jab, leaf-breath and phase-two neck deformations, source colors and ink style. Keep precisely the same 4x5 grid, twenty full characters, cell positioning and transparent background. No new poses, no added legs or hands, no hat, no text. This is a tiny consistent anatomy repair, NOT a redesign.",
+  "reference": "vfx/sources/boss-acting-v35/giraffe-original.png",
+  "detailReference": "User arrow points to the extra downward-left dangling belly leg, not the sideways left leg.",
+  "review": {
+    "frameCount": 20,
+    "torsoHoovesPerFrame": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "unchangedSpinCels": 16,
+    "method": "Visual inspection of generated full sheet and cropped production cels; this is not an automated anatomy detector."
+  },
+  "cleanupPromptFile": "docs/art/giraffe-four-legs-v36-cleanup.json"
+}

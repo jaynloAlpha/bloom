@@ -1,0 +1,11 @@
+{
+  "tool": "authoring-only OpenCV DIS / premultiplied RGBA",
+  "opencv": "5.0.0",
+  "idleFrames": 48,
+  "idleFps": 24,
+  "attackFrames": 32,
+  "attackFps": 30,
+  "cell": 320,
+  "runtime": "art\\lobbymascot\\lobby-motion-v24.png",
+  "bytes": 9067146
+}

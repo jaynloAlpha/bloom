@@ -1,0 +1,162 @@
+{
+  "tool": "built-in image_gen",
+  "style": "Use case: stylized-concept. A FINAL GAMEPLAY BACKGROUND, not a concept mood painting. Art direction: unmistakable CUPHEAD 1930s Fleischer rubber-hose cartoon stage, match the FIRST reference's visual language: eccentric squashy silhouettes, appealing grotesque visual jokes, hand inked contours with varying thickness, simple painted cel planes and hand-painted theatrical scenery, graphic shadow masses, slightly menacing comical energy. SECOND reference only establishes our original balloon game's mascot linework and ink colors; DO NOT put that character in the scene. Punchy but period-appropriate vermilion, ochre, dusty blue, ink navy, charcoal, cream accents. Flat graphic shapes with small restrained gouache washes, extremely subtle film grain. NOT a detailed watercolor storybook, not realistic European fantasy illustration, not beautiful empty fog, not antique parchment or uniformly sepia, not glossy 3D/vector clipart. Portrait 1:2 full bleed. Side scenery uses readable large exaggerated forms rather than thousands of small details. 3 clearly separated theater depth planes, not deep realistic vanishing-point tunnel. Central x=22%-78%, y=12%-76% must remain a low-detail low-to-medium-contrast PLAYFIELD with a real colored sky/back wall, NOT a blank cream fog hole. Detailed high-contrast props stay along outer edges and top corners. Bottom 17% is a graphic foreground floor/platform, no slingshot. No UI, no lettering, no border or curtains, no boss/main character, no enemies or balloons. Environmental faces can appear in one or two small side props only, with pie-cut pupils and grouchy eyebrows, never central targets. References are for STYLE ONLY. Render only the requested theme; do not insert carnival tents, coasters, wooden stages, a moon or boats unless explicitly requested for that scene. ",
+  "references": [
+    "C:/Users/ADMINI~1/AppData/Local/Temp/codex-clipboard-2bb2b149-8a74-4120-b51d-447012e48c26.png",
+    "C:/common/kids-games/minigame/art/lobbymascot/lobby-mascot-v22.png"
+  ],
+  "jobs": [
+    [
+      "capybara",
+      "Capybara hot-spring carnival: crooked orange bathhouse booths, squat striped tent roofs, a roller coaster looping in an absurd rubbery knot at upper edge, sleepy scowling awning at one side. Oval hot spring tubs at lower edges, oranges on cartoon trees. Red/cream, teal/ochre, quiet muted aqua central playfield. Wooden stage floor bottom 17%.",
+      "steam"
+    ],
+    [
+      "giraffe",
+      "Giraffe aerial acrobat circus: impossibly tall bent striped poles along side edges, tiny propeller weather vanes and skewed circus platforms, rubbery looping ropes hanging only at top corners, a few long-necked decorative lamp silhouettes. Mustard, dusty turquoise, red accents. Broad blue-green sky central field, scalloped wooden acrobat platform bottom 17%. Exaggerated leaning cutout set, not a realistic landscape.",
+      "wind"
+    ],
+    [
+      "bear",
+      "Swimming grizzly's absurd midnight swimming lake: broad stylized bottle-green lake, a short diving board bent like a spring on left edge, crooked chunky pine trees at sides with one tiny grumpy knot-hole face, moonlit flat water shapes. Teal, Prussian blue, silver, ochre. Central lake surface low contrast blue-green with sparse graphic ripples, thick plank dock at bottom 17%. No realistic forest detail.",
+      "water"
+    ],
+    [
+      "bat",
+      "Upside-down bat haunted belfry: angular collapsing bell towers and jagged roofs lean into top side corners, huge hanging bell with angry eyebrows only at right edge, thin crescent moon with a nasty little grin at upper left edge. Black navy, faded plum, smoky lavender, sharp ochre window accents. Calm muted purple-blue sky/back wall central actionfield, cracked simple stone theater platform bottom 17%. Comical villain set, not realistic Gothic fantasy.",
+      "stars"
+    ],
+    [
+      "carousel",
+      "Sinister carousel midway: huge distorted carousel canopy fragments only at upper corners, two wooden horse stage carvings at outside edges with sneering toothy grins, chunky curved brass poles, a few bright jewel bulbs. Vermilion, butter yellow, faded turquoise, black ink. Clear desaturated rosy-aqua center, circular striped wooden carousel deck along bottom 17%. Bold circus stage flats, not a scenic realistic amusement park.",
+      "wheel"
+    ],
+    [
+      "barista",
+      "Aloof coffee roastery stage: squat crooked coffee grinder with side-eye pie-cut eyes at far left, absurd goose-neck copper kettle with hooked spout at far right, one hanging black vinyl record at upper edge, giant stacked porcelain cup cutouts. Terracotta, inky teal, ochre, off-white. Quiet medium-light desaturated teal cafe back wall forms center, tilted checker cafe floor bottom 17%. Simplified grumpy cartoon objects, not a cozy detailed European cafe.",
+      "steam"
+    ],
+    [
+      "loofah",
+      "Grandmother's overbearing loofah soup kitchen: two squat clay casserole stoves on outer edges, one pot-lid has unfriendly thick eyebrows, dangling exaggerated long green loofahs in upper corners, one huge bent soup spoon leaning at side. Mustard yellow, moss green, charcoal, red accents. Clear low-detail muted sage back wall in center, black-cream slightly warped checker tiles at bottom 17%. Chunky comic kitchen props, not realistic cookware.",
+      "steam"
+    ],
+    [
+      "board",
+      "Cheating five-in-a-row board stage: impossible wooden checkerboard perspective, curled checkerboard terraces stacked at side edges, black and white large go-stone lanterns with suspicious side-eyes on outer rails, a folded rules-scroll shape without text at upper corner. Honey brown, cream, black and muted celadon. Broad quiet desaturated celadon central backplane, warped giant graphic checker squares on floor bottom 17%. Bold trickster cartoon scenery, not an elegant detailed Chinese landscape.",
+      "stones"
+    ],
+    [
+      "penguin",
+      "Penguin's pretentious ice ballroom: crooked art-deco spotlight towers along edges, overlarge sunglasses-shaped theater arch at distant upper edge, bowed icy columns and small skating penguin-shaped decorative silhouettes carved at sides, no living characters. Black, ivory, dusty ice-blue and hot blush accents. Pale blue-gray low-detail central ballroom wall, shiny flat ice dance floor with two graphic reflection shapes bottom 17%. Vaudeville comic stage, not ornate fantasy palace.",
+      "spotlight"
+    ],
+    [
+      "sword",
+      "Roaring sword's deranged radio broadcast stage: two oversized vintage microphones with jagged toothlike grille at outer sides, crooked camera silhouettes with a tiny irritated pie-cut lens eye, chunky zigzag wires framing top corners, little red recording lamp. Vermilion, charcoal, muted slate, ochre. Broad low-detail desaturated dusty red back wall in center; graphic battered wood radio-stage floor bottom 17%. Punchy menacing comedy, no text/screens/UI, not a realistic studio.",
+      "signal"
+    ],
+    [
+      "bun",
+      "Deceptive steamed-bun factory stage: giant squat bamboo steamer stacks at outer sides, exaggerated zipper-shaped pipes and a few chunky brass cogwheels at upper corners, one steamer lid has a sly tiny smirk. Ivory, deep bamboo ochre, vermilion, charcoal. Muted pale blue-gray factory wall in center, a simple oversized conveyor roller platform along bottom 17%. Funny untrustworthy cartoon machine silhouettes, not a detailed steampunk industrial painting.",
+      "steam"
+    ],
+    [
+      "car",
+      "Old red car's final-lap racetrack: tilted checker race flags and bulbous old garage facades at side edges, grinning tire-stack silhouette on one side, a wildly bent streetlight on the other, single broad curved race track at bottom 17%. Ink navy, faded brick red, ochre, cream. Quiet cool blue-gray night field at center, graphic tire skid curves on the lower floor only. 1930s speeding cartoon set, not realistic urban photography.",
+      "headlights"
+    ],
+    [
+      "bus",
+      "Absurd sightseeing city's stage: crooked squat yellow and blue tower blocks with exaggerated wavy roofs along both side edges, tiny camera-shaped street fixture with a suspicious lens eye on left, overlarge postcard landmarks as distant flat cutouts at top corners. Old tourist carnival atmosphere, sunny yellow, turquoise, vermilion, charcoal. Clear muted blue central sky with sparse cartoon clouds, curved amber street floor bottom 17%. No letters, buses or active characters; not a finely detailed real city.",
+      "city"
+    ],
+    [
+      "sheep",
+      "Affirmation sheep's paper meadow stage: rounded trophy-shaped trees with bent trunks at outer edges, a few big square sticky-note leaves with simple star/sun doodles, lopsided mirror stage prop at one edge with annoyed eyebrows on its decorative frame, paper cutout rolling hills. Cream, faded mint, ochre, dusky pink, black ink. Quiet muted warm green central hillside field; simple graphic grassy theater platform bottom 17%. Gentle but mischievous rubber-hose cartoon, not dreamy pastoral watercolor.",
+      "notes"
+    ],
+    [
+      "seal",
+      "Fake emperor jade palace stage: crooked chunky jade columns at outside edges, giant curled vermilion scroll ornaments at top corners, roof ridge shaped like a long rubbery golden dragon with suspicious pie-cut eyes and a toothy grin, scattered large bamboo-scroll shapes only along margins. Jade green, ochre gold, vermilion, black ink. Broad low-detail desaturated jade central palace wall; giant cracked seal-stone terrace floor bottom 17%. Absurd crooked imperial cartoon set, not ornate realistic historical palace.",
+      "embers"
+    ]
+  ],
+  "paths": [
+    {
+      "i": 0,
+      "id": "capybara",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-c2371820-b8f4-4ba4-a5bb-803c6643ad7f.png"
+    },
+    {
+      "i": 1,
+      "id": "giraffe",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-146772ff-0277-4f87-9469-be5db1fe4d58.png"
+    },
+    {
+      "i": 2,
+      "id": "bear",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-f43fc4a3-4879-41a8-9ba1-a2fadafc323e.png"
+    },
+    {
+      "i": 3,
+      "id": "bat",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-f0e92d93-795b-42b6-afa6-13a07125211a.png"
+    },
+    {
+      "i": 4,
+      "id": "carousel",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-b1675372-8fcf-4a84-a078-ead75eb36c2e.png"
+    },
+    {
+      "i": 5,
+      "id": "barista",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-567938d4-5a22-405e-bb43-cba8957b754d.png"
+    },
+    {
+      "i": 6,
+      "id": "loofah",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-329a6e9c-4785-48b9-a4af-b698bff571e2.png"
+    },
+    {
+      "i": 7,
+      "id": "board",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-f93d6a49-5a8b-4d87-a102-15e43c52ea25.png"
+    },
+    {
+      "i": 8,
+      "id": "penguin",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-0f013d21-e425-4419-8fdd-7c735d7dcecd.png"
+    },
+    {
+      "i": 9,
+      "id": "sword",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-a693bde3-a0da-46fb-b9a9-8223b8bc8e32.png"
+    },
+    {
+      "i": 10,
+      "id": "bun",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-35b9af43-74bb-49a1-a2c5-0dcf3b933d30.png"
+    },
+    {
+      "i": 11,
+      "id": "car",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-fa4c5e10-6747-4dad-8ed0-4238b0256bab.png"
+    },
+    {
+      "i": 12,
+      "id": "bus",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-d821c05d-53e3-4987-a4e5-321c758478b6.png"
+    },
+    {
+      "i": 13,
+      "id": "sheep",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-4d4af070-a6dd-4e4e-a849-0cb018c5c263.png"
+    },
+    {
+      "i": 14,
+      "id": "seal",
+      "path": "C:\\Users\\Administrator\\.codex\\generated_images\\01a148c6-4820-7641-83aa-3e6a3a3b2288\\exec-e5398fbf-7136-4c26-aaa5-10bf755c3f34.png"
+    }
+  ]
+}

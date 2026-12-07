@@ -1,0 +1,29 @@
+{
+  "name": "balloon-build",
+  "version": "0.1.0",
+  "private": true,
+  "description": "弹弓气球 · 轻量 ECS 微信小游戏",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:orbit-fan": "node --test tests/orbit-burst.test.js tests/orbit-balance.test.js tests/orbit-gesture.test.js",
+    "test:ios-loading": "node --test tests/legacy-ios-loading.test.js tests/loading-performance.test.js tests/runtime-mode.test.js",
+    "preview": "node tools/preview.js",
+    "logs": "node tools/logs.js",
+    "audit:bots": "node tools/audit-bots.js",
+    "audit:bosses": "node tools/audit-bots.js --bosses 15 --seconds 3000 --count 10 --policies greedy,random --workers 4 --out docs/boss-campaign-audit.json",
+    "audit:bosses:child": "node tools/audit-bots.js --bosses 15 --seconds 1800 --count 10 --modes companion --policies random,worst --cards random --aim novice --workers 4 --out docs/boss-child-audit.json",
+    "qa:bosses": "node tools/capture-fx.js --package-only --boss-encounters-only",
+    "audit:bots:verify": "node tools/audit-bots.js --count 10 --policy-counts lookahead=30,route-wind=5,route-fire=5,route-ice=5 --policies random,greedy,lookahead,route-wind,route-fire,route-ice --seed 10001 --workers 6 --out docs/bot-audit-validation.json --assert",
+    "build:dev": "node tools/build.js dev",
+    "build:release": "node tools/build.js release",
+    "release": "node tools/prepare-upload.js",
+    "release:check": "node tools/prepare-upload.js --check",
+    "release:equivalence": "node tools/check-release-equivalence.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "terser": "^5.51.2"
+  }
+}

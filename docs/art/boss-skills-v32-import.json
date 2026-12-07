@@ -1,0 +1,137 @@
+[
+  {
+    "kind": "masked-capybara",
+    "source": "vfx\\sources\\boss-skills-v32\\masked-capybara-repair.png",
+    "file": "art\\capybara\\skill-masked-capybara-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "giraffe",
+    "source": "vfx\\sources\\boss-skills-v32\\giraffe.png",
+    "file": "art\\giraffe\\skill-giraffe-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "swimming-bear",
+    "source": "vfx\\sources\\boss-skills-v32\\swimming-bear.png",
+    "file": "art\\wildlife\\skill-swimming-bear-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "bat",
+    "source": "vfx\\sources\\boss-skills-v32\\bat.png",
+    "file": "art\\menagerie\\skill-bat-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "carousel",
+    "source": "vfx\\sources\\boss-skills-v32\\carousel.png",
+    "file": "art\\wildlife\\skill-carousel-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "barista",
+    "source": "vfx\\sources\\boss-skills-v32\\barista.png",
+    "file": "art\\boss6\\skill-barista-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "loofah-granny",
+    "source": "vfx\\sources\\boss-skills-v32\\loofah-granny.png",
+    "file": "art\\boss7\\skill-loofah-granny-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "trick-board",
+    "source": "vfx\\sources\\boss-skills-v32\\trick-board.png",
+    "file": "art\\boss8\\skill-trick-board-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "elegant-penguin",
+    "source": "vfx\\sources\\boss-skills-v32\\elegant-penguin.png",
+    "file": "art\\boss9\\skill-elegant-penguin-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "roaring-sword",
+    "source": "vfx\\sources\\boss-skills-v32\\roaring-sword.png",
+    "file": "art\\boss10\\skill-roaring-sword-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "zipper-bun",
+    "source": "vfx\\sources\\boss-skills-v32\\zipper-bun.png",
+    "file": "art\\boss11\\skill-zipper-bun-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "vintage-car",
+    "source": "vfx\\sources\\boss-skills-v32\\vintage-car.png",
+    "file": "art\\boss12\\skill-vintage-car-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "city-bus",
+    "source": "vfx\\sources\\boss-skills-v32\\city-bus.png",
+    "file": "art\\boss13\\skill-city-bus-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "affirmation-sheep",
+    "source": "vfx\\sources\\boss-skills-v32\\affirmation-sheep.png",
+    "file": "art\\boss14\\skill-affirmation-sheep-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  },
+  {
+    "kind": "emperor-seal",
+    "source": "vfx\\sources\\boss-skills-v32\\emperor-seal.png",
+    "file": "art\\boss15\\skill-emperor-seal-v32.png",
+    "width": 768,
+    "height": 768,
+    "frames": 16,
+    "tool": "built-in image_gen"
+  }
+]

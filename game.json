@@ -1,0 +1,177 @@
+{
+  "deviceOrientation": "portrait",
+  "showStatusBar": false,
+  "iOSHighPerformance": true,
+  "subpackages": [
+    {
+      "name": "formations",
+      "root": "art/formations/"
+    },
+    {
+      "name": "results",
+      "root": "art/results/"
+    },
+    {
+      "name": "treasure",
+      "root": "art/treasure/"
+    },
+    {
+      "name": "music",
+      "root": "music/"
+    },
+    {
+      "name": "stage",
+      "root": "art/stage/"
+    },
+    {
+      "name": "worlds",
+      "root": "art/worlds/"
+    },
+    {
+      "name": "actors",
+      "root": "art/actors/"
+    },
+    {
+      "name": "foundation",
+      "root": "art/foundation/"
+    },
+    {
+      "name": "elements",
+      "root": "art/elements/"
+    },
+    {
+      "name": "icons",
+      "root": "art/icons/"
+    },
+    {
+      "name": "capybara",
+      "root": "art/capybara/"
+    },
+    {
+      "name": "giraffe",
+      "root": "art/giraffe/"
+    },
+    {
+      "name": "wildlife",
+      "root": "art/wildlife/"
+    },
+    {
+      "name": "menagerie",
+      "root": "art/menagerie/"
+    },
+    {
+      "name": "depthicons",
+      "root": "art/depthicons/"
+    },
+    {
+      "name": "depthfx",
+      "root": "art/depthfx/"
+    },
+    {
+      "name": "festival1",
+      "root": "art/festival1/"
+    },
+    {
+      "name": "festival2",
+      "root": "art/festival2/"
+    },
+    {
+      "name": "festival4",
+      "root": "art/festival4/"
+    },
+    {
+      "name": "festival5",
+      "root": "art/festival5/"
+    },
+    {
+      "name": "festival6",
+      "root": "art/festival6/"
+    },
+    {
+      "name": "festival7",
+      "root": "art/festival7/"
+    },
+    {
+      "name": "boss6",
+      "root": "art/boss6/"
+    },
+    {
+      "name": "boss7",
+      "root": "art/boss7/"
+    },
+    {
+      "name": "boss8",
+      "root": "art/boss8/"
+    },
+    {
+      "name": "boss9",
+      "root": "art/boss9/"
+    },
+    {
+      "name": "boss10",
+      "root": "art/boss10/"
+    },
+    {
+      "name": "boss11",
+      "root": "art/boss11/"
+    },
+    {
+      "name": "boss12",
+      "root": "art/boss12/"
+    },
+    {
+      "name": "boss13",
+      "root": "art/boss13/"
+    },
+    {
+      "name": "boss14",
+      "root": "art/boss14/"
+    },
+    {
+      "name": "boss15",
+      "root": "art/boss15/"
+    },
+    {
+      "name": "festivalprops",
+      "root": "art/festivalprops/"
+    },
+    {
+      "name": "festival3",
+      "root": "art/festival3/"
+    },
+    {
+      "name": "fusionfx",
+      "root": "art/fusionfx/"
+    },
+    {
+      "name": "fusionlegacy",
+      "root": "art/fusionlegacy/"
+    },
+    {
+      "name": "lobbyicons",
+      "root": "art/lobbyicons/"
+    },
+    {
+      "name": "lobbymascot",
+      "root": "art/lobbymascot/"
+    },
+    {
+      "name": "bosssummons",
+      "root": "art/bosssummons/"
+    },
+    {
+      "name": "terminals",
+      "root": "art/terminals/"
+    },
+    {
+      "name": "relicstage",
+      "root": "art/relicstage/"
+    }
+  ],
+  "networkTimeout": {
+    "request": 10000,
+    "connectSocket": 10000,
+    "uploadFile": 10000,
+    "downloadFile": 10000
+  }
+}

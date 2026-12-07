@@ -1,0 +1,16 @@
+{
+  "tool": "built-in image_gen",
+  "repairPrompts": {
+    "21": "Precise anatomy repair of this isolated cartoon catcher glove sprite. Replace only the malformed hand with ONE clean ivory 1930s Cuphead-style FOUR-FINGER glove: exactly THREE rounded fingers spread upward and ONE thumb spread left, attached to ONE palm. A small clearly separate rectangular glove cuff at bottom, NO arm. Palm has only two short crease lines, no face. Same warm ivory, thick dark brown ink and light paper grain. Remove the unrelated little brown triangular cap below the glove. Actual fully transparent background. Whole glove centered with 15 percent padding, no cropped fingers, no extra palm bulges that look like thumbs, no text.",
+    "22": "Repair this exact catcher glove holding a red smiling ball. There must be ONE hand with exactly FOUR digits: ONE clear thumb curves across the LOWER LEFT FRONT edge of the red ball; ONE index finger curls over the upper left of ball; TWO curled fingers wrap its right edge, giving THREE fingers plus ONE thumb total. ONE simple palm behind ball, not two nested palms or a second hand. Small rectangular cuff below wrist, NO arm. Red smiling ball visible in middle. Preserve cheerful red ball face, ivory glove, thick dark brown hand ink, warm simple cel shading and small yellow catch ticks. Remove the unrelated tiny brown triangle below. Entire glove and ball fit within canvas with 15 percent padding. Actual transparent alpha, no backdrop, no writing.",
+    "23": "Correct this cartoon catch-release sprite into ONE clear FOUR-FINGER ivory glove tossing ONE whole small smiling red ball above it. Exactly THREE rounded fingers and ONE thumb on ONE palm, small rectangular cuff below, NO arm, no extra digits. Red ball is completely inside canvas, not clipped, with breathing space above it. Four small yellow action ticks indicate a satisfying catch/release. Same 1930s Cuphead rubber-hose hand ink, warm ivory/red/gold flat colors and restrained vintage grain as reference. Fully transparent background. Entire gesture centered with 15 percent padding, no other object or text."
+  },
+  "finalGrip": "Generate one NEW anatomically clear cartoon sprite: a SINGLE ivory FOUR-DIGIT glove gripping a small smiling red rubber ball. Cuphead 1930s hand-ink style, warm ivory and red flat cels, thick dark brown outline, gentle print grain. Make the anatomy extremely simple and easy to count: THREE small curled fingertip ovals in a row along the TOP of the ball, and exactly ONE thumb crossing the ball's LOWER RIGHT edge. The RED BALL HIDES THE PALM. A single narrow wrist leads straight down to a small rectangular cuff. NO broad white crescent encircling the bottom of the ball, NO white bulge on lower left, NO second thumb, NO second palm, NO hands wrapping around other hands. Exactly three top fingertips and one right thumb, total FOUR digits. Whole red ball face remains visible. One compact four-finger glove only, NO arm. Two small yellow catch ticks at right. Centered complete sprite with ample transparent margin, actual transparent background, no text or other objects.",
+  "frames": [
+    21,
+    22,
+    23
+  ],
+  "iconIndex": 18,
+  "source": "vfx/sources/special-relics-v42/glove-repair/"
+}

@@ -1,0 +1,26 @@
+node_modules/
+coverage/
+dist/
+*.log
+project.private.config.json
+preview/chrome-profile/
+preview/chrome-qa-profile/
+preview/*.png
+preview/visual-check.cjs
+
+# 制作源文件：体积过大（vfx 约 400MB），不进版本库。
+# 运行时真正用到的产物在 assets/ 下（assets/audio、assets/fx），那些要提交。
+/audio/
+/vfx/
+
+# 审计/平衡报告产物：可由 tools/audit-* 重新生成，体积大，不入库
+/docs/*.json
+/docs/*.jsonl
+/docs/*.html
+
+# 少量历史遗留规则
+vfx/tmp/
+vfx/.venv/
+vfx/**/__pycache__/
+vfx/**/*.kra~
+audio/tmp/

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "festival_1",
+    "file": "art/festival1/festival-1-v32.png",
+    "source": "art\\festival1\\festival-1-v19.png",
+    "originalFrames": 32,
+    "retainedFrames": 16,
+    "keep": [
+      0,
+      2
+    ],
+    "logicalMap": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "pixelIdentical": true,
+    "originalSize": [
+      887,
+      1774
+    ],
+    "packedSize": [
+      864,
+      980
+    ]
+  },
+  {
+    "id": "festival_2",
+    "file": "art/festival2/festival-2-v32.png",
+    "source": "art\\festival2\\festival-2-v19.png",
+    "originalFrames": 32,
+    "retainedFrames": 16,
+    "keep": [
+      0,
+      2
+    ],
+    "logicalMap": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "pixelIdentical": true,
+    "originalSize": [
+      887,
+      1774
+    ],
+    "packedSize": [
+      932,
+      924
+    ]
+  },
+  {
+    "id": "festival_3",
+    "file": "art/festival3/festival-3-v32.png",
+    "source": "art\\festival3\\festival-3-v19.png",
+    "originalFrames": 32,
+    "retainedFrames": 16,
+    "keep": [
+      0,
+      2
+    ],
+    "logicalMap": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "pixelIdentical": true,
+    "originalSize": [
+      887,
+      1774
+    ],
+    "packedSize": [
+      936,
+      956
+    ]
+  },
+  {
+    "id": "festival_4",
+    "file": "art/festival4/festival-4-v33.png",
+    "source": "art\\festival4\\festival-4-v19.png",
+    "originalFrames": 32,
+    "retainedFrames": 16,
+    "keep": [
+      0,
+      2
+    ],
+    "logicalMap": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "pixelIdentical": true,
+    "originalSize": [
+      887,
+      1774
+    ],
+    "packedSize": [
+      984,
+      928
+    ]
+  },
+  {
+    "id": "festival_5",
+    "file": "art/festival5/festival-5-v33.png",
+    "source": "art\\festival5\\festival-5-v19.png",
+    "originalFrames": 32,
+    "retainedFrames": 16,
+    "keep": [
+      0,
+      2
+    ],
+    "logicalMap": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "pixelIdentical": true,
+    "originalSize": [
+      887,
+      1774
+    ],
+    "packedSize": [
+      948,
+      1204
+    ]
+  },
+  {
+    "id": "festival_6",
+    "file": "art/festival6/festival-6-v33.png",
+    "source": "art\\festival6\\festival-6-v19.png",
+    "originalFrames": 32,
+    "retainedFrames": 16,
+    "keep": [
+      0,
+      2
+    ],
+    "logicalMap": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "pixelIdentical": true,
+    "originalSize": [
+      887,
+      1774
+    ],
+    "packedSize": [
+      908,
+      1040
+    ]
+  }
+]

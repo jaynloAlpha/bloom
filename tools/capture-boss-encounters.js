@@ -1,0 +1,24 @@
+const fs=require('node:fs'),path=require('node:path');
+const kinds=require('../src/config/bosses'),{designs}=require('../src/config/boss-designs');
+module.exports=async function(call,root){
+ const evaluate=async expression=>{const r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value;};
+ const reports=[];
+ await evaluate(`globalThis.__bossQA={setup(index,half=false){const{game:g,renderer:r}=__app;g.suspended=true;g.reset();g.world.clear();r.resize({width:390,height:844,top:54,bottom:34,dpr:1});g.resize(r.height,r.pullGain);g.mode='running';g.run.level=99;g.run.spawnIn=99999;g.run.encounters=index;g.run.nextBossAt=0;g.bossArtReady=g.sceneArtReady=true;g.run.active.invulnerable=999;g.run.scenery.chapter=index;g.run.scenery.age=2;g.autoEnabled=false;g.suspended=false;g.update(1/120);g.update(1/120);g.run.nextBossAt=99999;const e=g.world.query('boss')[0][1];if(half){e.boss.hp=e.boss.maxHp*.45;g.update(1/120);}return e;},step(seconds){const{game:g,renderer:r}=__app;g.suspended=false;for(let i=0;i<seconds*120;i++)g.update(1/120);g.suspended=true;r.draw(g,0);}};true;`);
+ for(let i=0;i<kinds.length;i++){
+  const id=kinds[i],row={boss:id,idea:designs[id].idea,frames:[]};
+  for(const phase of ['tell','attack','second']){
+   const state=await evaluate(`(()=>{const e=__bossQA.setup(${i},${phase==='second'}),b=e.boss,g=__app.game;const wanted=${JSON.stringify(phase)};for(let t=0;t<1800;t++){g.suspended=false;g.update(1/120);const s=b.encounter;if((wanted==='tell'&&s.stage==='tell'&&s.clock>.55)||(wanted==='attack'&&s.stage==='active'&&s.clock>2.3)||(wanted==='second'&&s.phaseTwo&&s.stage==='active'&&s.clock>2.3))break;}g.suspended=true;for(const[,a]of g.world.query('position'))if(!Number.isFinite(a.position.x)||!Number.isFinite(a.position.y))throw Error('Nonfinite boss coordinates');const before=JSON.stringify([g.run,[...g.world.entities]]);__app.renderer.draw(g,0);__app.renderer.draw(g,0);if(before!==JSON.stringify([g.run,[...g.world.entities]]))throw Error('Renderer mutated encounter');return{phase:b.phase,stage:b.encounter.stage,parts:g.world.query('stageProp').length,threats:g.world.query('stageHazard').length};})()`);
+   const pixels=await evaluate("__app.renderer.canvas.toDataURL('image/jpeg',.94).split(',')[1]"),file='vfx/previews/boss-v30-'+id+'-'+phase+'.jpg';fs.writeFileSync(path.join(root,file),Buffer.from(pixels,'base64'));row.frames.push({file,...state});
+  }
+  reports.push(row);
+ }
+ // A short real-time recording contains the live warning, launch, advancing
+ // wall and recovery, rather than a sequence of hand-positioned mockups.
+ const clips=[];
+ for(const index of [6,10,11]){
+  const movie=await evaluate(`(async()=>{__bossQA.setup(${index},true);const{game:g,renderer:r}=__app;g.suspended=true;const chunks=[],stream=r.canvas.captureStream(30),rec=new MediaRecorder(stream,{mimeType:'video/webm;codecs=vp9',videoBitsPerSecond:1400000});rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};const done=new Promise(resolve=>{rec.onstop=async()=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result.split(',')[1]);reader.readAsDataURL(new Blob(chunks,{type:'video/webm'}));};});rec.start();let frames=0;await new Promise(resolve=>{const timer=setInterval(()=>{g.suspended=false;g.update(1/30);g.suspended=true;r.draw(g,0);if(++frames>=240){clearInterval(timer);resolve();}},1000/30);});rec.stop();const data=await done;stream.getTracks().forEach(t=>t.stop());return data;})()`);
+  const file='vfx/previews/boss-v30-'+kinds[index]+'.webm';fs.writeFileSync(path.join(root,file),Buffer.from(movie,'base64'));clips.push(file);
+ }
+ const performance=await evaluate(`(()=>{__bossQA.setup(6,true);const{game:g,renderer:r}=__app;g.run.build={mage:3,multi:3,wind:1,ice:1,electric:1};g.run.stats.damage=8;g.run.stats.projectiles=5;g.run.stats.pierce=2;g.run.stats.mage=3;g.run.stats.wind=1;g.run.stats.ice=1;g.run.stats.electric=1;const update=[],draw=[];let homing=0;for(let i=0;i<240;i++){g.suspended=false;if(i%22===0){g.aim={x:Math.sin(i)*30,y:96};g.releaseAim();}let t=performance.now();g.update(1/60);update.push(performance.now()-t);g.suspended=true;t=performance.now();r.draw(g,0);draw.push(performance.now()-t);homing=Math.max(homing,g.world.query('projectile').filter(([,a])=>a.projectile.homing).length);}const q=(a,p)=>a.sort((x,y)=>x-y)[Math.floor(a.length*p)];return{samples:240,updateP95:q(update,.95),drawP95:q(draw,.95),updateP99:q(update,.99),drawP99:q(draw,.99),maxHoming:homing,note:'Headless Chromium software Canvas CPU timings; not physical iPhone/iPad FPS.'};})()`);
+ const report={passed:true,bosses:reports,clips,performance};fs.writeFileSync(path.join(root,'docs/boss-encounters-visual-qa.json'),JSON.stringify(report,null,2)+'\n');return{passed:true,bosses:15,frames:45,clips:3,performance};
+};

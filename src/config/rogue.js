@@ -1,0 +1,1 @@
+module.exports={slots:{style:1,element:2,core:2,support:3},expansions:[[3,'core'],[4,'support'],[5,'element'],[7,'support'],[9,'core'],[11,'support']],masteryLimit:3,rankWeight:.8,affinity:1.18,labels:{style:'职业',element:'元素',core:'核心',support:'辅助'},rerolls:1,skips:1,rareOfferChance:.3,rareOffers:2,rareLimit:1,eliteEvery:9,firstCorePicks:4,mainBosses:15};

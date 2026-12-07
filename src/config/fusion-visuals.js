@@ -1,0 +1,19 @@
+// One authored silhouette per fusion, shared by actual events and renderer.
+module.exports={
+ acidfire:{row:0,color:'#D9D94B',mode:'burst'},
+ cryocorrode:{row:1,color:'#9EDACC',mode:'burst'},
+ miasma:{row:2,color:'#7FCB91',mode:'field'},
+ electrolysis:{row:3,color:'#E5EE73',mode:'link'},
+ shatterstone:{row:4,color:'#C8BB69',mode:'burst'},
+ lavastone:{row:5,color:'#EB9A4F',mode:'field'},
+ icewall:{row:6,color:'#AFE1ED',mode:'field'},
+ sandstorm:{row:7,color:'#DAB775',mode:'field'},
+ blizzard:{row:0,sheet:'fusion_legacy',color:'#AFE8E8',mode:'burst'},
+ steam:{row:1,sheet:'fusion_legacy',color:'#EBCBC3',mode:'burst'},
+ meteor:{row:2,sheet:'fusion_legacy',color:'#E5A26A',mode:'burst'},
+ thousand:{row:3,sheet:'fusion_legacy',color:'#B6EDE3',mode:'burst'},
+ thunderstorm:{row:4,sheet:'fusion_legacy',color:'#B9D9BB',mode:'field'},
+ frostshock:{row:5,sheet:'fusion_legacy',color:'#A9D8EE',mode:'link'},
+ rekindle:{row:6,sheet:'fusion_legacy',color:'#E4BD80',mode:'burst'},
+ starvault:{row:7,sheet:'fusion_legacy',color:'#D1B3F0',mode:'burst'}
+};

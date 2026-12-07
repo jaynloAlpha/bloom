@@ -1,0 +1,41 @@
+{
+  "name": "气球不服气",
+  "slogan": "不服？再来一球！",
+  "introduction": "这届气球，个个不服气！拉开弹弓，把它们打到漏气。随机挑技能、自由配卡牌，火龙卷、连锁闪电轮番上场；倒立长颈鹿、戏精企鹅等怪咖头目接力整活。复古卡通画风，从轻松解压到极限挑战，每一局都有新花样。",
+  "introductionCharacters": 96,
+  "alternatives": [
+    {
+      "name": "气球欠收拾",
+      "positioning": "更皮、更直接地表达打气球解压。"
+    },
+    {
+      "name": "这些气球不对劲",
+      "positioning": "更强调怪咖角色和荒诞感，名称较长。"
+    }
+  ],
+  "status": "design-proposal",
+  "createdOn": "2026-10-23",
+  "generation": {
+    "tool": "built-in image_gen",
+    "reference": "art/lobbymascot/lobby-mascot-v22.png",
+    "prompt": "Use case: stylized-concept.\nAsset type: a finished premium WeChat casual-game avatar/app icon, ONE square full-bleed image, approximately 1024x1024, designed to stay immediately readable at 48 px and inside a circular crop. This is actual game brand artwork, not a mockup, no typography.\nInput image: the referenced image is ONLY a character identity and drawing-style reference. Recompose it completely as a purpose-designed close-up icon. Preserve the established ORIGINAL cream-yellow spherical balloon-headed protagonist, pie-cut black eyes, red round cheeks, inked face lines, a wooden Y-shaped slingshot, and ochre-yellow four-finger cartoon glove. This is NOT Cuphead's cup character; no cup, no straw.\nPrimary request: A charming, cheeky, slightly mischievous balloon hero who looks hilariously unconvinced and defiantly ready for another shot. The mood corresponds to the Chinese game title '气球不服气' (The Balloon Won't Admit Defeat): playful comic attitude, not frightening or aggressive.\nComposition: very large expressive balloon head occupying about 70 percent of the square, three-quarter view tilted only slightly, balanced optical center. One eyebrow raised, the other confidently arched, a wide asymmetrical grin, and puffed proud cheek. The face must dominate with clear, huge eye shapes and clean readable contours. Include the little balloon knot as a secondary cue near the bottom. A single ochre four-finger gloved hand grips a rich honey-brown wooden Y slingshot rising at the lower-left beside the face. Slingshot fork must be instantly legible and not cut across the eyes or smile. Only head, one glove, and slingshot, no legs and no tiny full-body figure. All critical details sit inside the central 80 percent circle-safe area. The outer corners contain background only.\nStyle: exceptionally polished 1930s rubber-hose animation cel art, hand-inked bold charcoal contours, warm vintage lithograph color, restrained paper grain, subtle handmade asymmetry, elegant graphic design with a strong large silhouette, smooth confident curves. Match the reference's precise face identity and warm colors, but simplify tiny seams and texture for an icon. Thick variable-weight outlines, broad controlled cel shading. Family-friendly comic mischief.\nBackdrop: solid rich dark petrol teal with a single broad muted vermilion-red graphic halo behind the cream head, a restrained warm golden edge accent separating the silhouette. Uncluttered, high contrast, balanced warm/cool palette. Avoid a light beige on light beige result.\nConstraints: completely original, no text, letters, numbers, watermark, border frame, UI, phones, collage, multiple versions, rounded-corner mask, extraneous props, other characters, stars scattered everywhere, detailed scenery, realistic skin, 3D render, glossy mobile-game plastic, excessive grain, blur, gore, or horror teeth. If fingers are visible, precisely FOUR digits in the sole gloved hand. Deliver a single beautifully finished ready-to-use square avatar image."
+  },
+  "files": {
+    "master": "avatar-master-v1.png",
+    "upload": "avatar-144-v1.png",
+    "highResolution": "avatar-512-v1.png"
+  },
+  "avatarRequirements": {
+    "preferredFormat": "png",
+    "width": 144,
+    "height": 144,
+    "maxBytes": 2097152,
+    "source": "用户提供的微信后台头像要求截图"
+  },
+  "validatedExport": {
+    "format": "png",
+    "width": 144,
+    "height": 144,
+    "bytes": 47959
+  }
+}
